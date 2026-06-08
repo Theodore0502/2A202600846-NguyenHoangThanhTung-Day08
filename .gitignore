@@ -1,0 +1,29 @@
+# Virtual environments
+.venv/
+venv/
+env/
+.env
+
+
+# Python cache files
+__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+
+# Downloaded & Generated Data
+data/landing/legal/*.pdf
+data/landing/legal/*.docx
+data/landing/news/*.json
+data/landing/news/*.html
+data/standardized/legal/*.md
+data/standardized/news/*.md
+
+# Vector Database
+data/vectorstore/
+
+# IDE/OS files
+.vscode/
+.idea/
+.DS_Store
+

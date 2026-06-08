@@ -1,0 +1,44 @@
+Chuyển sang dùng Ollama là một lựa chọn cực kỳ tuyệt vời và gọn nhẹ! Ollama giúp bạn chạy các mô hình AI cục bộ cực kỳ mượt mà, không cần cấu hình phức tạp như thư viện transformers và đặc biệt là tối ưu phần cứng rất tốt.
+
+Để chạy được đoạn code trên bằng Ollama, bạn làm theo các bước sau nhé:
+
+Bước 1: Cài đặt phần mềm Ollama (Nếu bạn chưa cài)
+Bạn phải cài đặt phần mềm lõi của Ollama vào máy tính thì code Python mới gọi được.
+
+Truy cập https://ollama.com/download
+Tải bản cho Windows và cài đặt như phần mềm bình thường.
+Cài xong, bạn sẽ thấy icon con Llama nhỏ ở khay hệ thống (góc phải dưới màn hình).
+Bước 2: Chuyển thư mục lưu Model sang ổ D (Rất quan trọng!)
+Giống như HuggingFace, mặc định Ollama sẽ tải model về ổ C: (nằm ở C:\Users\<Tên_Máy>\.ollama\models). Vì lúc nãy bạn muốn lưu ở D:\AI20K\models, để ép Ollama lưu sang ổ D, bạn làm như sau:
+
+Bấm nút Start trên Windows, gõ tìm kiếm chữ Environment Variables -> Chọn Edit the system environment variables.
+Bấm nút Environment Variables... ở góc dưới cùng.
+Ở ô User variables, bấm New...
+Variable name: gõ OLLAMA_MODELS
+Variable value: gõ D:\AI20K\ollama_models (bạn nên tạo thư mục riêng cho ollama để không lẫn với các model khác).
+Bấm OK để lưu lại.
+Quan trọng: Bạn phải tắt hẳn phần mềm Ollama đang chạy ngầm (Click chuột phải vào icon con Llama ở khay hệ thống -> chọn Quit Ollama). Sau đó mở lại ứng dụng Ollama để nó nhận thư mục mới.
+Bước 3: Tải Model về máy
+Bạn mở Terminal (Command Prompt hoặc PowerShell) lên và gõ lệnh sau để tải model:
+
+bash
+ollama pull ducquoc/gemma4-fast-sonnet
+Lệnh này sẽ tiến hành tải file trọng số của model về đúng thư mục ổ D mà bạn vừa cấu hình ở Bước 2.
+
+Bước 4: Chạy code Python
+Bạn mở Terminal tại thư mục Day08_RAG_pipeline_cohort2 và cài thư viện ollama cho Python:
+
+bash
+pip install ollama
+Sau đó, bạn chỉ cần thay nội dung file test_ctransformers.py của bạn bằng đúng đoạn code bạn vừa gửi:
+
+python
+from ollama import chat
+print("Đang suy luận...")
+response = chat(
+    model='ducquoc/gemma4-fast-sonnet',
+    messages=[{'role': 'user', 'content': 'Hello!'}],
+)
+print("\n--- KẾT QUẢ ---")
+print(response.message.content)
+Chạy thử file và tận hưởng kết quả nhé! Quá trình này đơn giản hơn transformers rất nhiều vì bạn không cần Access Token và không sợ lỗi tương thích phiên bản GPU.
