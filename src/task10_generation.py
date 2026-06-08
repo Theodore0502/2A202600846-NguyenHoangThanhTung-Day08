@@ -117,7 +117,7 @@ def format_context(chunks: list[dict]) -> str:
 # GENERATION
 # =============================================================================
 
-def generate_with_citation(query: str, top_k: int = TOP_K, score_threshold: float = 0.01) -> dict:
+def generate_with_citation(query: str, top_k: int = TOP_K, score_threshold: float = 0.01, use_reranking: bool = True) -> dict:
     """
     End-to-end RAG generation có citation.
 
@@ -142,7 +142,7 @@ def generate_with_citation(query: str, top_k: int = TOP_K, score_threshold: floa
         }
     """
     # Step 1: Retrieve
-    chunks = retrieve(query, top_k=top_k, score_threshold=score_threshold)
+    chunks = retrieve(query, top_k=top_k, score_threshold=score_threshold, use_reranking=use_reranking)
     
     # Step 2: Reorder
     reordered = reorder_for_llm(chunks)

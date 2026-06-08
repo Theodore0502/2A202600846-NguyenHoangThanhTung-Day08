@@ -1,17 +1,62 @@
 [
   {
-    "question": "Hình phạt cho tội tàng trữ trái phép chất ma tuý theo Điều 249 Bộ luật Hình sự?",
-    "expected_answer": "Phạt tù từ 1 đến 5 năm đối với trường hợp tàng trữ từ 1g đến dưới 5g heroin hoặc cocaine, hoặc chất ma tuý khác với khối lượng tương đương.",
-    "expected_context": "Bộ luật Hình sự 2015, Điều 249"
+    "question": "Hình phạt cho tội tàng trữ trái phép chất ma tuý theo pháp luật hiện hành?",
+    "expected_answer": "Theo Điều 249 Bộ luật Hình sự 2015 (sửa đổi, bổ sung 2017), người nào tàng trữ trái phép chất ma tuý có thể bị phạt tù từ 01 năm đến 05 năm. Trong trường hợp nghiêm trọng hơn (như có tổ chức, phạm tội nhiều lần, tàng trữ khối lượng lớn), hình phạt có thể lên tới 20 năm tù hoặc tù chung thân."
   },
   {
-    "question": "Luật Phòng chống ma tuý 2021 quy định những hình thức cai nghiện nào?",
-    "expected_answer": "Cai nghiện tự nguyện tại gia đình, cai nghiện tự nguyện tại cộng đồng, cai nghiện tự nguyện tại cơ sở cai nghiện, và cai nghiện bắt buộc tại cơ sở cai nghiện.",
-    "expected_context": "Luật Phòng chống ma tuý 2021, Chương V"
+    "question": "Cơ quan nào có thẩm quyền quyết định cai nghiện ma tuý bắt buộc?",
+    "expected_answer": "Theo Luật Phòng, chống ma tuý 2021, Tòa án nhân dân cấp huyện có thẩm quyền quyết định áp dụng biện pháp đưa vào cơ sở cai nghiện bắt buộc."
   },
   {
-    "question": "Danh mục các chất ma tuý thuộc nhóm I theo quy định pháp luật Việt Nam gồm những chất nào?",
-    "expected_answer": "Nhóm I gồm các chất ma tuý tuyệt đối cấm sử dụng trong y học và đời sống, bao gồm heroin, cocaine, methamphetamine, MDMA (ecstasy), cannabis (cần sa), và các chất tương tự.",
-    "expected_context": "Nghị định 57/2022/NĐ-CP, Phụ lục I"
+    "question": "Người bị đưa vào cơ sở cai nghiện bắt buộc có những quyền lợi gì?",
+    "expected_answer": "Theo Luật Phòng, chống ma tuý 2021, người bị đưa vào cơ sở cai nghiện bắt buộc có quyền được học văn hóa, học nghề, tham gia lao động, được chăm sóc y tế, phục hồi chức năng và các quyền lợi khác về sinh hoạt."
+  },
+  {
+    "question": "Việc sản xuất trái phép chất ma túy bị xử lý hình sự như thế nào?",
+    "expected_answer": "Theo Điều 248 Bộ luật Hình sự 2015, người phạm tội sản xuất trái phép chất ma túy có thể bị phạt tù từ 02 năm đến 07 năm. Mức phạt có thể tăng lên đến 20 năm tù, tù chung thân hoặc tử hình tùy thuộc vào mức độ và khối lượng ma túy."
+  },
+  {
+    "question": "Ca sĩ Chi Dân bị điều tra về hành vi gì liên quan đến ma túy?",
+    "expected_answer": "Ca sĩ Chi Dân bị cơ quan chức năng điều tra về hành vi 'Tổ chức sử dụng trái phép chất ma túy' cùng với một số đối tượng khác."
+  },
+  {
+    "question": "Người mẫu An Tây bị khởi tố vì hành vi gì?",
+    "expected_answer": "Người mẫu An Tây (Andrea Aybar) bị cơ quan điều tra khởi tố và bắt tạm giam về hành vi 'Tổ chức sử dụng trái phép chất ma túy'."
+  },
+  {
+    "question": "Hành vi tổ chức sử dụng trái phép chất ma túy bị xử lý như thế nào?",
+    "expected_answer": "Theo Điều 255 Bộ luật Hình sự, hành vi tổ chức sử dụng trái phép chất ma túy bị truy cứu trách nhiệm hình sự với mức phạt tù từ 02 năm đến 07 năm, cao nhất có thể lên tới tù chung thân."
+  },
+  {
+    "question": "Người nghiện ma túy có thể tự nguyện cai nghiện tại đâu?",
+    "expected_answer": "Theo Luật Phòng, chống ma túy 2021, người nghiện có thể đăng ký cai nghiện ma túy tự nguyện tại gia đình, cộng đồng hoặc tại cơ sở cai nghiện ma túy."
+  },
+  {
+    "question": "Người chưa thành niên nghiện ma túy có bị đưa vào cơ sở cai nghiện bắt buộc không?",
+    "expected_answer": "Người từ đủ 12 tuổi đến dưới 18 tuổi nghiện ma túy có thể bị đưa vào cơ sở cai nghiện bắt buộc nếu thuộc các trường hợp do luật quy định, nhưng không coi đây là biện pháp xử lý vi phạm hành chính."
+  },
+  {
+    "question": "Ca sĩ Châu Việt Cường bị kết án bao nhiêu năm tù và vì tội gì?",
+    "expected_answer": "Ca sĩ Châu Việt Cường bị kết án 13 năm tù về tội 'Giết người' sau khi có hành vi ảo giác do sử dụng ma túy."
+  },
+  {
+    "question": "Diễn viên hài Hữu Tín bị kết án tù vì tội gì?",
+    "expected_answer": "Diễn viên hài Hữu Tín bị kết án tù về tội 'Tổ chức sử dụng trái phép chất ma túy'."
+  },
+  {
+    "question": "Tội vận chuyển trái phép chất ma túy bị phạt thế nào?",
+    "expected_answer": "Theo Điều 250 Bộ luật Hình sự, người vận chuyển trái phép chất ma túy có thể bị phạt tù từ 02 năm đến 07 năm, mức phạt cao nhất có thể lên đến 20 năm tù, tù chung thân hoặc tử hình."
+  },
+  {
+    "question": "Nhà nước có chính sách gì đối với người cai nghiện ma túy tự nguyện?",
+    "expected_answer": "Nhà nước có chính sách hỗ trợ một phần kinh phí đối với người cai nghiện ma túy tự nguyện tại cơ sở cai nghiện công lập, và miễn, giảm chi phí đối với một số đối tượng chính sách."
+  },
+  {
+    "question": "Tội chứa chấp việc sử dụng trái phép chất ma túy bị xử lý như thế nào?",
+    "expected_answer": "Theo Điều 256 Bộ luật Hình sự, hành vi chứa chấp việc sử dụng trái phép chất ma túy có thể bị phạt tù từ 02 năm đến 07 năm, mức phạt cao nhất có thể lên tới 15 năm tù."
+  },
+  {
+    "question": "Cơ quan nào có thẩm quyền yêu cầu xét nghiệm chất ma túy trong cơ thể?",
+    "expected_answer": "Cơ quan Công an có thẩm quyền yêu cầu xét nghiệm chất ma túy trong cơ thể đối với người có dấu hiệu sử dụng trái phép chất ma túy."
   }
 ]
